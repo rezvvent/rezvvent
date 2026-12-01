@@ -271,6 +271,7 @@ from data and model training to retrieval local inference evaluation and deliver
 
 ## my projects!!!
 
+- [**pocherk**](https://github.com/rezvvent/pocherk) · pairwise ranking of AI drafts that learns from choices and edits, evaluated on PRISM
 - [**tinymodel lab**](https://github.com/rezvvent/tinymodel-lab) — model profiling onnx export and inference benchmarks
 - [**salary ml**](https://github.com/rezvvent/prod-hackathon-salary-ml) — catboost salary prediction with mlflow and fastapi
 - [**stridelab**](https://github.com/rezvvent/StrideLab) — neural controllers learning to walk through neuroevolution
