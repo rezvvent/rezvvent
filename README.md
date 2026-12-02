@@ -10,6 +10,7 @@ ml ml ml ml!!!!!!
 <p>
   <a href="https://t.me/rezvent"><img src="./assets/contact-telegram.svg?case=lowercase" width="144" height="44" alt="message on telegram" /></a>
   &nbsp;&nbsp; <a href="mailto:brxdeveloper@gmail.com">email</a>
+  &nbsp;&nbsp; <a href="https://huggingface.co/rezvent">hugging face</a>
 </p>
 
 [ml & ai](#ml--ai) &nbsp; · &nbsp; [frontend](#frontend) &nbsp; · &nbsp; [backend](#backend) &nbsp; · &nbsp; [infrastructure](#infrastructure) &nbsp; · &nbsp; [my projects!!!](#my-projects)
