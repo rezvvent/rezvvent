@@ -272,6 +272,7 @@ from data and model training to retrieval local inference evaluation and deliver
 
 ## my projects!!!
 
+- [**codex switchboard**](https://github.com/rezvvent/codex-tools) — native macos codex account switching, live quota tracking and isolated project sessions
 - [**pocherk**](https://github.com/rezvvent/pocherk) · pairwise ranking of AI drafts that learns from choices and edits, evaluated on PRISM
 - [**tinymodel lab**](https://github.com/rezvvent/tinymodel-lab) — model profiling onnx export and inference benchmarks
 - [**salary ml**](https://github.com/rezvvent/prod-hackathon-salary-ml) — catboost salary prediction with mlflow and fastapi
